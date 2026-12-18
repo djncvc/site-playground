@@ -116,8 +116,7 @@ window.I18N = {
             successMsg: "Хвала вам на подршци! Наш координатор ће вас контактирати у најкраћем року."
         },
         partners: {
-            title: "Пријатељи НАУМ-а",
-            tagline: "Заједничка мисија. Заједничка подршка. Више прилика за таленте.",
+            title: "Пријатељи Центра",
             desc: "Пријатељи НАУМ-а су појединци, компаније, институције и организације који препознају значај улагања у потенцијал надарене и талентоване дјеце и младих и са нама дијеле мисију стварања подстицајног окружења за њихов развој."
         },
         programsView: {
@@ -322,8 +321,7 @@ window.I18N = {
             successMsg: "Hvala vam na podršci! Naš koordinator će vas kontaktirati u najkraćem roku."
         },
         partners: {
-            title: "Prijatelji NAUM-a",
-            tagline: "Zajednička misija. Zajednička podrška. Više prilika za talente.",
+            title: "Prijatelji Centra",
             desc: "Prijatelji NAUM-a su pojedinci, kompanije, institucije i organizacije koji prepoznaju značaj ulaganja u potencijal nadarene i talentovane djece i mladih i sa nama dijele misiju stvaranja podsticajnog okruženja za njihov razvoj."
         },
         programsView: {
@@ -528,8 +526,7 @@ window.I18N = {
             successMsg: "Thank you for supporting our mission! Our team will contact you shortly."
         },
         partners: {
-            title: "Friends of NAUM",
-            tagline: "Shared mission. Shared support. More opportunities for talent.",
+            title: "Friends of the Center",
             desc: "Friends of NAUM are individuals, companies, institutions, and organizations that recognize the importance of investing in the potential of gifted and talented youth, sharing our mission of creating an inspiring environment for their growth."
         },
         programsView: {

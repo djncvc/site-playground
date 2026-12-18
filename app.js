@@ -918,36 +918,33 @@ function App() {
                 </Section>
 
                 {/* Partners Section (Prijatelji NAUM-a) */}
-                <Section id="partners-section" className="text-center pt-12 pb-6 scroll-mt-24">
-                    <span className="text-xs font-bold uppercase tracking-widest text-pink-600 bg-pink-50 px-3 py-1 rounded-full border border-pink-200">
-                        {t?.partners?.title || "Пријатељи НАУМ-а"}
-                    </span>
-                    
-                    {/* Motivacioni uvodni tekst */}
-                    <div className="max-w-3xl mx-auto mt-4 mb-10">
-                        <h3 className="text-xl md:text-2xl font-extrabold text-slate-900 mb-3 leading-snug">
-                            {t?.partners?.tagline || "Заједничка мисија. Заједничка подршка. Више прилика за таленте."}
-                        </h3>
-                        <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                            {t?.partners?.desc || "Пријатељи НАУМ-а су појединци, компаније, институције и организације који препознају значај улагања у потенцијал надарене и талентоване дјеце и младих и са нама дијеле мисију стварања подстицајног окружења за њихов развој."}
+                <Section id="partners-section" className="bg-white text-left py-16 md:py-20 scroll-mt-24">
+                    <div className="max-w-5xl mx-auto">
+                    <div className="max-w-2xl mb-8 md:mb-12">
+                        <div aria-hidden="true" className="w-16 h-[3px] bg-teal-600/70 mb-6" />
+                        <h2 className="text-3xl md:text-4xl font-semibold tracking-tight text-slate-900 mb-4">
+                            {t.partners.title}
+                        </h2>
+                        <p className="text-slate-600 text-base md:text-xl leading-relaxed">
+                            {t.partners.desc}
                         </p>
                     </div>
 
-                    {/* Čiste kartice partnera (samo nazivi, bez uloga) */}
-                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 max-w-5xl mx-auto">
+                    <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 md:gap-x-10 list-none m-0 p-0">
                         {PARTNERS_DATA.map((partner, idx) => {
                             const partnerName = (lang === 'lat' ? partner.lat : lang === 'en' ? partner.en : partner.name) || partner.name;
                             return (
-                                <div 
+                                <li
                                     key={idx} 
-                                    className={`min-h-[88px] rounded-2xl border flex items-center justify-center text-center p-5 transition-all hover:scale-105 shadow-sm ${partner.color}`}
+                                    className="min-h-[96px] md:min-h-[112px] border-b border-slate-300 flex items-center py-6"
                                 >
-                                    <span className="font-extrabold text-base md:text-lg leading-snug">
+                                    <span className="font-medium text-base md:text-lg text-slate-800 leading-snug">
                                         {partnerName}
                                     </span>
-                                </div>
+                                </li>
                             );
                         })}
+                    </ul>
                     </div>
                 </Section>
 

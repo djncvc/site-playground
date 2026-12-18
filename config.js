@@ -361,6 +361,42 @@ window.PARTNERS_DATA = [
         lat: "Muzička škola \"Opus conmusica\"",
         en: "Music School \"Opus conmusica\"",
         color: "border-rose-200 text-rose-900 bg-rose-50/70" 
+    },
+    {
+        name: "Компанија RT-RK",
+        lat: "Kompanija RT-RK",
+        en: "Company RT-RK",
+        color: "border-blue-200 text-blue-900 bg-blue-50/70"
+    },
+    {
+        name: "Народна библиотека \"Иво Андрић\" Челинац",
+        lat: "Narodna biblioteka \"Ivo Andrić\" Čelinac",
+        en: "Public Library \"Ivo Andrić\" Čelinac",
+        color: "border-teal-200 text-teal-900 bg-teal-50/70"
+    },
+    {
+        name: "Издавачка кућа \"Имприматур\"",
+        lat: "Izdavačka kuća \"Imprimatur\"",
+        en: "Publishing House \"Imprimatur\"",
+        color: "border-indigo-200 text-indigo-900 bg-indigo-50/70"
+    },
+    {
+        name: "Библиотека сестара Гајић",
+        lat: "Biblioteka sestara Gajić",
+        en: "Gajić Sisters Library",
+        color: "border-amber-200 text-amber-900 bg-amber-50/70"
+    },
+    {
+        name: "Компанија OPTIMA Група",
+        lat: "Kompanija OPTIMA Grupa",
+        en: "Company OPTIMA Group",
+        color: "border-rose-200 text-rose-900 bg-rose-50/70"
+    },
+    {
+        name: "Визитор центар Пецка",
+        lat: "Visitor center Pecka",
+        en: "Visitor Center Pecka",
+        color: "border-teal-200 text-teal-900 bg-teal-50/70"
     }
 ];
 

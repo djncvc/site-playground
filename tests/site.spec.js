@@ -293,11 +293,11 @@ test.describe('NAUM Website - Comprehensive E2E Test Suite', () => {
 
         const partnersSection = page.locator('#partners-section');
 
-        await expect(partnersSection.locator('h3')).toContainText('Заједничка мисија. Заједничка подршка. Више прилика за таленте.');
-        await expect(partnersSection.locator('p')).toContainText('Пријатељи НАУМ-а су појединци, компаније, институције и организације');
+        await expect(partnersSection.getByRole('heading', { name: 'Пријатељи Центра' })).toBeVisible();
+        await expect(partnersSection.locator('p')).toHaveText('Пријатељи НАУМ-а су појединци, компаније, институције и организације који препознају значај улагања у потенцијал надарене и талентоване дјеце и младих и са нама дијеле мисију стварања подстицајног окружења за њихов развој.');
 
-        const partnerBoxes = partnersSection.locator('span.font-extrabold');
-        await expect(partnerBoxes).toHaveCount(7);
+        const partnerBoxes = partnersSection.getByRole('listitem');
+        await expect(partnerBoxes).toHaveCount(13);
 
         // 1. Fondacija "Kaća"
         await expect(partnerBoxes.nth(0)).toContainText('Фондација "Каћа"');
@@ -305,6 +305,30 @@ test.describe('NAUM Website - Comprehensive E2E Test Suite', () => {
         await expect(partnerBoxes.nth(1)).toContainText('Компанија LANACO');
         // 3. Grad Banja Luka
         await expect(partnerBoxes.nth(2)).toContainText('Град Бања Лука');
+
+        await expect(partnerBoxes).toContainText([
+            'Фондација "Каћа"', 'Компанија LANACO', 'Град Бања Лука',
+            'Град Бијељина', 'Друштво психолога Републике Српске', 'Менса БиХ',
+            'Музичка школа "Opus conmusica"', 'Компанија RT-RK',
+            'Народна библиотека "Иво Андрић" Челинац', 'Издавачка кућа "Имприматур"',
+            'Библиотека сестара Гајић', 'Компанија OPTIMA Група', 'Визитор центар Пецка'
+        ]);
+
+        await page.click('button[title="Latinica"]');
+        await expect(partnerBoxes.nth(7)).toHaveText('Kompanija RT-RK');
+        await expect(partnerBoxes.nth(8)).toHaveText('Narodna biblioteka "Ivo Andrić" Čelinac');
+        await expect(partnerBoxes.nth(9)).toHaveText('Izdavačka kuća "Imprimatur"');
+        await expect(partnerBoxes.nth(10)).toHaveText('Biblioteka sestara Gajić');
+        await expect(partnerBoxes.nth(11)).toHaveText('Kompanija OPTIMA Grupa');
+        await expect(partnerBoxes.nth(12)).toHaveText('Visitor center Pecka');
+
+        await page.click('button[title="English"]');
+        await expect(partnerBoxes.nth(7)).toHaveText('Company RT-RK');
+        await expect(partnerBoxes.nth(8)).toHaveText('Public Library "Ivo Andrić" Čelinac');
+        await expect(partnerBoxes.nth(9)).toHaveText('Publishing House "Imprimatur"');
+        await expect(partnerBoxes.nth(10)).toHaveText('Gajić Sisters Library');
+        await expect(partnerBoxes.nth(11)).toHaveText('Company OPTIMA Group');
+        await expect(partnerBoxes.nth(12)).toHaveText('Visitor Center Pecka');
     });
 
     test('10. Support the Center ("Подржи рад Центра") form is operational', async ({ page }) => {
